@@ -15,6 +15,7 @@
   pluginURL="&pluginURL;"
   support="https://github.com/johnngone/micro-editor-unraid/issues"
   min="6.12.0"
+  icon="micro-editor.png"
 >
   <CHANGES>
   <![CDATA[
